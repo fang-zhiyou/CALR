@@ -47,8 +47,11 @@ Parameters:
 The latest version of CIC-IDS2017 can be obtained from link [1], while the other datasets are all available on Kaggle. The access links for each dataset are provided below:
 
 [1] CIC-IDS2017      https://intrusion-detection.distrinet-research.be/CNS2022/index.html
+
 [2] CIC-IDS2018      https://www.kaggle.com/datasets/towhidultonmoy/cicids2018
+
 [3] CIC-DDoS2019     https://www.kaggle.com/datasets/dhoogla/cicddos2019
+
 [4] CICAPT-IIoT2024  https://www.kaggle.com/datasets/waqarkha/cicapt-iiot
 
 After downloading, you need to convert the datasets to Parquet format and save them in the `data` folder.
